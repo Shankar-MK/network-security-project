@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unified Cloud Security Framework</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Home Page / Main Menu -->
+    <div id="home-page" class="page active">
+        <div class="menu-container">
+            <h1 class="glitch" data-text="Unified Security Framework">Unified Security Framework</h1>
+            <p class="subtitle">Select a module to begin.</p>
+            <div class="button-container">
+                <button id="goToCip" class="menu-button">
+                    <span class="icon">⚙️</span>
+                    Cloud Interoperability Protocol (CIP)
+                </button>
+                <button id="goToPtet" class="menu-button">
+                    <span class="icon">📧</span>
+                    Threat Emulation Training (P-TET)
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- CIP Page -->
+    <div id="cip-page" class="page">
+        <div class="module-container">
+            <button class="back-button">← Back to Home</button>
+            <h2>CIP - Local Deployment</h2>
+            <form id="cip-form">
+                <input type="text" id="resource-name" placeholder="Enter resource name (e.g., my-app-db)" required>
+                <select id="provider-select">
+                    <option value="AWS">AWS</option>
+                    <option value="GCP">GCP</option>
+                    <option value="Azure">Azure</option>
+                </select>
+                <button type="submit">Create Local Resource</button>
+            </form>
+            <div class="response" id="cip-response"></div>
+        </div>
+    </div>
+
+    <!-- P-TET Page -->
+    <div id="ptet-page" class="page">
+        <div class="module-container">
+            <button class="back-button">← Back to Home</button>
+            <h2>Proactive Threat Emulation Training (P-TET)</h2>
+            <form id="ptet-form">
+                <input type="email" id="target-email" placeholder="Enter target email address" required>
+                <select id="role-select">
+                    <option value="Finance">Finance</option>
+                    <option value="Engineering">Engineering</option>
+                </select>
+                <button type="submit">Launch Simulation</button>
+            </form>
+            <div class="response" id="ptet-response"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
